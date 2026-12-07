@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOLTA STRIKERS — out-dribble 12 clubs, master 8 skills, win 3 match lengths in 5 modes</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #071a12;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    width: min(960px, 96vw);
+    height: auto;
+    image-rendering: auto;
+    border: 2px solid #1d4d2a;
+    border-radius: 8px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+    background: #0b1f14;
+  }
+  #foot {
+    color: #8fb89a;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+  #foot b { color: #d7ffd7; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="foot"><b>VOLTA STRIKERS</b> — WASD move · mouse aims · click / SPACE shoot · X pass · T through pass · SHIFT sprint · S tackle · C chip · V curve · F flick · B bicycle kick · M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
